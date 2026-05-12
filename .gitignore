@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+model/*.pkl
+model/*.joblib
+mlruns/
+.DS_Store
+.vscode/
+GitHub_VSCode_SSH_Guia.html
+Sesion_1_Sistemas_ML.html
+Silabo_MLOps_Immersion.pptx
+Taller_1_Alt_VSCode_Setup.html
